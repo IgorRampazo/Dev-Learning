@@ -17,9 +17,9 @@
 
 ## Sobre / About
 
-> Este repositório reúne materiais de estudo, exercícios práticos, anotações pessoais e conteúdos de cursos relacionados ao desenvolvimento de software e ciência da computação.Ele funciona como um espaço centralizado para aprendizado, experimentação e consolidação de conceitos, servindo tanto como histórico da minha evolução quanto como base de consulta futura.
+> Este repositório reúne a maior parte dos meus materiais de estudo, exercícios práticos e anotações relacionados ao desenvolvimento de software e ciência da computação, servindo como apoio ao aprendizado e registro da minha evolução.
 
-> This repository brings together study materials, practical exercises, personal notes, and course content related to software development and computer science.It serves as a centralized space for learning, experimentation, and concept consolidation, acting both as a record of my progress and a future reference base.
+> This repository gathers most of my study materials, practical exercises, and notes related to software development and computer science, serving as support for learning and a record of my progress.
 
 <br>
 
