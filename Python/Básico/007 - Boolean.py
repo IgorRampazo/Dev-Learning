@@ -1,0 +1,6 @@
+# (Boolean) - Tipo de dados que apenas retorna 2 resultados (Verdadeiro / Falso)
+print(8 == 4)
+print(8 != 5)
+print(type(True))
+print(type(8 == 4))
+print(type(8 != 5))

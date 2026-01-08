@@ -1,0 +1,44 @@
+{
+   "Pessoas": [
+      {
+         "nome": "Lucas Almeida",
+         "idade": 28,
+         "email": "lucas.almeida@example.com",
+         "telefone": "(11) 93456-7890",
+         "cidade": "São Paulo",
+         "estado": "SP"
+      },
+      {
+         "nome": "Fernanda Souza",
+         "idade": 34,
+         "email": "fernanda.souza@example.com",
+         "telefone": "(21) 98888-1234",
+         "cidade": "Rio de Janeiro",
+         "estado": "RJ"
+      },
+      {
+         "nome": "Carlos Henrique",
+         "idade": 41,
+         "email": "carlos.henrique@example.com",
+         "telefone": "(31) 97654-3210",
+         "cidade": "Belo Horizonte",
+         "estado": "MG"
+      },
+      {
+         "nome": "Aline Costa",
+         "idade": 25,
+         "email": "aline.costa@example.com",
+         "telefone": "(41) 91234-5678",
+         "cidade": "Curitiba",
+         "estado": "PR"
+      },
+      {
+         "nome": "Rafael Mendes",
+         "idade": 30,
+         "email": "rafael.mendes@example.com",
+         "telefone": "(51) 98765-4321",
+         "cidade": "Porto Alegre",
+         "estado": "RS"
+      }
+   ]
+}

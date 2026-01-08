@@ -1,0 +1,83 @@
+# Unity generated folders (não versionáveis)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+ExportedObj/
+
+# Cache do Rider
+[Aa]ssets/Plugins/Editor/JetBrains*
+*.DotSettings.user
+
+# Cache do Visual Studio
+.vs/
+*.suo
+*.user
+*.userprefs
+*.VC.db
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.tmp
+*.booproj
+*.svd
+mono_crash.*
+sysinfo.txt
+
+# Arquivos de build
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+crashlytics-build.properties
+
+# Arquivos de projeto gerados automaticamente
+*.csproj
+*.unityproj
+*.sln
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Blender autosaves
+*.blend1
+*.blend1.meta
+
+# Endereçáveis (Addressables)
+ServerData/
+[Aa]ssets/StreamingAssets/aa*
+[Aa]ssets/Addressables_Temp*
+[Aa]ssets/AddressableAssetsData/link.xml*
+[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+# Unity Visual Scripting
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+
+# Unity Test Runner
+[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Arquivos temporários do Unity
+*.log
+*.utmp
+
+# Gradle (caso use Android)
+.gradle/
+
+# IDEs alternativos
+.consulo/
+
+# Ignorar ferramentas da Asset Store se não usadas
+# [Aa]ssets/AssetStoreTools*
+
+# Ignorar pasta PackageCache se usada fora do controle de versão (opcional)
+[Aa]ssets/../PackageCache/

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+   <link rel="stylesheet" href="style.css">
+   <title>Calculadora</title>
+</head>
+<body>
+   <div class="container">
+      <!-- --------------- -->
+      <!-- * Calculadora * -->
+      <div class="calculadora">
+         <input type="text" name="" id="" class="display" placeholder="0" disabled>
+
+         <table>
+            <tr>
+               <td><button class="btn btn-cls">C</button></td>
+               <td><button class="btn btn-num opr">(</button></td>
+               <td><button class="btn btn-num opr">)</button></td>
+               <td><button class="btn btn-del">&laquo;</button></td>
+            </tr>
+            <tr>
+               <td><button class="btn btn-num">7</button></td>
+               <td><button class="btn btn-num">8</button></td>
+               <td><button class="btn btn-num">9</button></td>
+               <td><button class="btn btn-num opr">/</button></td>
+            </tr>
+            <tr>
+               <td><button class="btn btn-num">4</button></td>
+               <td><button class="btn btn-num">5</button></td>
+               <td><button class="btn btn-num">6</button></td>
+               <td><button class="btn btn-num opr">*</button></td>
+            </tr>
+            <tr>
+               <td><button class="btn btn-num">1</button></td>
+               <td><button class="btn btn-num">2</button></td>
+               <td><button class="btn btn-num">3</button></td>
+               <td><button class="btn btn-num opr">+</button></td>
+            </tr>
+            <tr>
+               <td><button class="btn btn-num">.</button></td>
+               <td><button class="btn btn-num">0</button></td>
+               <td><button class="btn btn-eq">=</button></td>
+               <td><button class="btn btn-num opr">-</button></td>
+            </tr>
+         </table>
+      </div>
+
+      <!-- ------------- -->
+      <!-- * Histórico * -->
+      <i class="bi bi-clock b-ht" title="Exibir Histórico"></i>
+
+      <div class="historico">
+         <p>Histórico</p>
+         
+         <ul class="ht-list">
+         </ul>
+
+         <i class="bi bi-trash3"></i>
+      </div>
+   </div>
+
+   <script src="script.js"></script>
+</body>
+</html>

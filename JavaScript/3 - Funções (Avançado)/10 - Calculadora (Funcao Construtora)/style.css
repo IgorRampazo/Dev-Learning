@@ -1,0 +1,239 @@
+* 
+{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Satoshi', sans-serif;
+   list-style: none;
+}
+
+body 
+{
+   position: relative;
+   background-color: #F3F9F6; /* verde salmão claro */
+   width: 100%;
+   height: 100vh;
+   overflow: hidden;
+}
+
+body::-webkit-scrollbar 
+{
+   display: none;
+}
+
+.container 
+{
+   position: relative;
+   width: 100%;
+   height: 100vh;
+   overflow: hidden;
+}
+
+.calculadora 
+{
+   position: absolute;
+   width: calc(100% - 300px);
+   padding: 1rem;
+   bottom: 0;
+
+   input 
+   {
+      width: calc(100% - 1rem);
+      margin: 2rem .5rem;
+      text-align: right;
+      height: 350px;
+      outline: none;
+      background: none;
+      border: none;
+      border-bottom: 1px solid #B7D8CC;
+      font-size: 2em;
+      color: #4D4D4D;
+   }
+
+   table 
+   {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0.5rem;
+
+      tr 
+      {
+
+         td 
+         {
+            width: 25%;
+            height: 100%;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            padding: 0;
+
+            button 
+            {
+               width: 100%;
+               padding: 1.2rem;
+               display: flex;
+               align-items: center;
+               justify-content: center;
+               border: none;
+               background: #FFFFFF;
+               cursor: pointer;
+               transition: background-color 0.3s;
+               color: #558B6E;
+               border-radius: 3px;
+               font-weight: 400;
+
+               &:is(.btn-cls, .btn-eq) 
+               {
+                  background: #FFDAC1;
+                  color: #FF6F61;
+                  font-weight: 900;
+               }
+
+               &.opr 
+               {
+                  background: #558B6E40;
+                  color: #558B6E80;
+                  font-weight: 900;
+               }
+
+               &.btn-del 
+               {
+                  background: #558B6E;
+                  color: #FFFFFF;
+                  font-weight: 900;
+               }
+            }
+         }
+      }
+   }
+}
+
+.b-ht 
+{
+   position: absolute;
+   inset: 1.5rem 1.5rem auto auto;
+   z-index: 2;
+   display: none;
+   cursor: pointer;
+}
+
+.historico 
+{
+   position: absolute;
+   inset: 0 0 auto auto;
+   width: 300px;
+   height: 100vh;
+   padding: 1.5rem 1rem 1rem 1rem;
+   overflow: hidden;
+
+   & p 
+   {
+      font-size: 1em;
+      color: #4D4D4D;
+      margin-bottom: 1.5rem;
+   }
+
+   & ul 
+   {
+      height: 100%;
+      overflow-y: auto;
+      padding: 0 1rem 0 0;
+
+      &::-webkit-scrollbar 
+      {
+         width: 3px;
+         background: none;
+      }
+
+      &::-webkit-scrollbar-thumb 
+      {
+         background: #B5EAD7;
+      }
+
+      li 
+      {
+         height: fit-content;
+         display: flex;
+         flex-direction: column;
+         align-items: flex-end;
+         gap: 1rem;
+         padding: 1rem;
+         transition: .3s all ease;
+         border-radius: 5px;
+         cursor: pointer;
+
+         &:hover 
+         {
+            background-color: #E0F7EC;
+         }
+
+         span 
+         {
+            font-size: .85em;
+            color: #888;
+            letter-spacing: 2px;
+         }
+
+         p 
+         {
+            font-size: 1.2em;
+            margin: 0;
+            color: #4D4D4D;
+         }
+      }
+   }
+
+   & .bi-trash3 
+   {
+      position: absolute;
+      inset: auto 1.5rem 1.5rem auto;
+      width: 40px;
+      height: 40px;
+      color: #4D4D4D;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: .5s all ease;
+
+      &:hover 
+      {
+         background: #FFDAC150;
+      }
+   }
+}
+
+@media (max-width: 700px) 
+{
+   .b-ht 
+   {
+      display: block;
+   }
+
+   .calculadora 
+   {
+      width: 100%;
+   }
+
+   .historico 
+   {
+      width: 80%;
+      right: -100%;
+      background: #FDF6F0;
+      backdrop-filter: blur(5px);
+      border-left: 1px solid #FFDAC1;
+      z-index: 1;
+
+      &.active 
+      {
+         right: 0;
+
+         & ul li:hover 
+         {
+            background-color: #FFECE2;
+         }
+      }
+   }
+}

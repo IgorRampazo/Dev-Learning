@@ -1,0 +1,34 @@
+Promisse: Objeto JS que quepresenta uma operação assíncrona e seu valor resultante que pode:
+
+  1 - Pendente (Pending): Ainda esta sendo processada.
+  2 - Cumprida (Fulfilled): Foi concluida com sucesso.
+  3 - Rejeitada (Rejected): Falhou com erro.
+
+Resolve e Reject: São funções usadas para indicar o fim da operação:
+
+  - resolve(valor): Finaliza com sucesso.
+  - reject(erro): Finaliza com erro.
+
+Métodos Principais:
+
+  - all:
+    - Aguarda todas as promisses serem resolvidas.
+    - Se uma falher, a Promisse final falha.
+    - Retorna um array com os resultados.
+  
+  - allSettled:
+    - Aguarda todas as promisses serem resolvidas, com/sem erros.
+    - Retorna um array  com {status, value | reason}.
+  
+  - race:
+    - Retorna a 1° promise que finalizar (com/sem erros).
+    - Ignora as demais depois disso.
+  
+  - any:
+    - Retorna a 1° que for resolvida com sucesso.
+    - Só rejeita se todas falharem.
+
+Async e Await:
+
+  - Async: Torna uma função assíncrona(sempre retorna uma promise), e dentro pode usar awai.
+  - Await: Pausa a execução da função até que a Promise seja resolvida/rejeite.

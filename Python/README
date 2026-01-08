@@ -1,0 +1,50 @@
+```go
+package main
+
+type Me struct{
+  Code string
+  Job string
+  BestAndFavoriteSkill string
+  SweetHeart string
+}
+
+func main() {
+  me := &Me{
+    Job: "Security Researcher and RedTeam",
+    SweetHeart: "01",
+    Code: "PHP and Go and Python and Java and Rust",
+    BestAndFavoriteSkill: "Web Hacking :D"
+  }
+  _ = me
+}
+```
+
+<table style="border: 1px solid red">
+   <tr>
+      <td  width="300px">
+         <img src="https://octodex.github.com/images/topguntocat.png" alt="imagem octocat"/>
+      </td>
+      <td  width="700px">
+          ```go
+package main
+
+type Me struct{
+  Code string
+  Job string
+  BestAndFavoriteSkill string
+  SweetHeart string
+}
+
+func main() {
+  me := &Me{
+    Job: "Security Researcher and RedTeam",
+    SweetHeart: "01",
+    Code: "PHP and Go and Python and Java and Rust",
+    BestAndFavoriteSkill: "Web Hacking :D"
+  }
+  _ = me
+}
+```
+      </td>
+   </tr>
+</table>

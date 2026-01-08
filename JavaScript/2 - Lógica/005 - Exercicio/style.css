@@ -1,0 +1,64 @@
+*
+{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Satoshi', sans-serif;
+}
+
+body
+{
+   background: #f0f0f8;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   padding: 1.5rem;
+}
+
+form
+{
+   width: 100%;
+   max-width: 500px;
+   height: min-content;
+   padding: 1.5rem;
+   background: #fff;
+   border: 1px solid #ccc;
+   display: flex;
+   flex-direction: column;
+   gap: .8rem;
+}
+
+form input
+{
+   border: 1px solid #ccc;
+   outline: none;
+   padding: 1rem;
+   letter-spacing: 1px;
+}
+
+form button
+{
+   margin-top: 20px;
+   border: none;
+   padding: 1rem;
+   background: #ddb9f1;
+   color: #9857ba;
+   letter-spacing: 3px;
+   font-size: .8em;
+   text-transform: uppercase;
+}
+
+form #resultado
+{
+   font-size: 1.2em;
+   margin-top: 10px;
+   text-align: center;
+   font-weight: bold;
+   padding: .8rem 1rem;
+   display: none;
+}
+
+form #resultado.good {display: block; color: #61a856; background: #cdffb2;}
+form #resultado.alert {display: block; color: #a8a456; background: #fffbb2;}
+form #resultado.bad {display: block; color: #a85656; background: #ffb2b2;}

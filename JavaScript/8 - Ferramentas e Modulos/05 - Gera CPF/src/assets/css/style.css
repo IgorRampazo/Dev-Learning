@@ -1,0 +1,19 @@
+*
+{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+body
+{
+   background: #151515;
+   padding: 15px;
+}
+
+.result
+{
+   background: #fff;
+   color: red;
+}

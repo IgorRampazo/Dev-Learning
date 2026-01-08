@@ -1,0 +1,1 @@
+{"version":3,"file":"bundle.js","mappings":";;;;AAAA,IAAIA,IAAI,GAAG,MAAM;AACjB,IAAIC,KAAK,aAAAC,MAAA,CAAUF,IAAI,CAAE;AAEzBG,KAAK,CAACF,KAAK,CAAC,C","sources":["webpack://webpack/./src/index.js"],"sourcesContent":["let nome = 'Igor';\r\nlet frase = `Olá ${nome}`;\r\n\r\nalert(frase);"],"names":["nome","frase","concat","alert"],"ignoreList":[],"sourceRoot":""}

@@ -1,0 +1,1 @@
+console.log("Inserido pela Vinculação ao Arquivo Js");
